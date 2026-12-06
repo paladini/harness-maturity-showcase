@@ -31,8 +31,8 @@ test("the leaderboard exposes category and selection-provenance filters", () => 
 });
 
 test("the study coverage links to the unavailable pinned sources", () => {
-  assert.match(html, /1\.12\.1 study includes 5,974 of 6,002 pinned repositories/);
-  assert.match(html, /2026-12-05-scanner-refresh-1-12-1-corpus\/manifest\.json[^>]*>1\.12\.1 run manifest/);
+  assert.match(html, /1\.12\.3 study includes 5,974 of 6,002 pinned repositories/);
+  assert.match(html, /2026-12-06-scanner-refresh-1-12-3-corpus\/manifest\.json[^>]*>1\.12\.3 run manifest/);
 });
 
 test("the leaderboard includes accessible pagination controls", () => {
@@ -40,7 +40,7 @@ test("the leaderboard includes accessible pagination controls", () => {
   assert.match(html, /id="page-summary" aria-live="polite" aria-atomic="true"/);
   assert.match(html, /id="previous-page" type="button" aria-controls="rows" disabled/);
   assert.match(html, /id="next-page" type="button" aria-controls="rows" disabled/);
-  assert.match(html, /app\.js\?v=20261114\.3/);
+  assert.match(html, /app\.js\?v=20261206\.1/);
 });
 
 test("all full study records expose reproducible reports", () => {
