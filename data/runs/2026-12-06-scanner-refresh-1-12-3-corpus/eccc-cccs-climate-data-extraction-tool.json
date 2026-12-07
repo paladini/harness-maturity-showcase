@@ -3,7 +3,7 @@
     "name": "harness-score",
     "version": "1.12.3"
   },
-  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\eccc-cccs-climate-data-extraction-tool",
+  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\eccc-cccs-climate-data-extraction-tool",
   "truncated": false,
   "verdicts": {
     "maturity": {

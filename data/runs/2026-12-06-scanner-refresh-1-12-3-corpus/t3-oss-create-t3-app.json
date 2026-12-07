@@ -3,7 +3,7 @@
     "name": "harness-score",
     "version": "1.12.3"
   },
-  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\t3-oss-create-t3-app",
+  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\t3-oss-create-t3-app",
   "truncated": false,
   "verdicts": {
     "maturity": {

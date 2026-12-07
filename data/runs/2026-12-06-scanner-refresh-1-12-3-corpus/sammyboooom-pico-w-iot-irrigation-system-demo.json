@@ -3,7 +3,7 @@
     "name": "harness-score",
     "version": "1.12.3"
   },
-  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\sammyboooom-pico-w-iot-irrigation-system-demo",
+  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\sammyboooom-pico-w-iot-irrigation-system-demo",
   "truncated": false,
   "verdicts": {
     "maturity": {
