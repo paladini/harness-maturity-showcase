@@ -18,8 +18,8 @@ transparent way to inspect the evidence behind every listing.
 
 This repository currently combines four evidence sets:
 
-- 5,974 pinned, reproducible reports in the newest immutable
-  `harness-score@1.12.3` snapshot from the
+- 5,979 pinned, reproducible reports in the newest immutable
+  `harness-score@1.12.5` snapshot from the
   [Harness Maturity Analysis](https://github.com/paladini/harness-maturity-analysis),
   including 500 randomly sampled scientific software projects, 500
   repositories with AI coding-agent and IDE guidance files, 500
@@ -27,10 +27,11 @@ This repository currently combines four evidence sets:
   projects, 25 media editing projects, 500 video game AI projects, 500
   agent-ecosystem projects, 500 agriculture software projects, 816 developer
   infrastructure projects, 1,000 geospatial and mapping projects, and 1,000 broadly popular GitHub software projects
-  selected from recorded searches. The 6,002-entry 1.12.3 run records 28 pins
-  that could not be scored in this run; earlier versioned reports remain
-  available. See the [1.12.3 run manifest](data/runs/2026-12-06-scanner-refresh-1-12-3-corpus/manifest.json)
-  and the [Linux fallback receipt](data/runs/2026-12-06-scanner-refresh-1-12-3-corpus/scan-environment-2026-12-06-linux-fallback.json),
+  selected from recorded searches. The 6,002-entry 1.12.5 run records 23 pins
+  that were unavailable or could not produce a complete verdict; earlier
+  versioned reports remain available. See the [1.12.5 run manifest](data/runs/2026-12-09-scanner-refresh-1-12-5-corpus/manifest.json)
+  and [scan environment receipt](data/runs/2026-12-09-scanner-refresh-1-12-5-corpus/scan-environment-2026-12-09.json),
+  the earlier [1.12.3 run manifest](data/runs/2026-12-06-scanner-refresh-1-12-3-corpus/manifest.json),
   the earlier [1.8.5 run manifest](data/runs/2026-11-14-scanner-refresh-1-8-5-recovery-1-corpus/manifest.json),
   and the [developer infrastructure import](data/runs/2026-10-13-developer-infrastructure-popularity-816-corpus/README.md),
   [geospatial and mapping import](data/runs/2026-10-14-geospatial-mapping-popularity-1000-corpus/README.md),

@@ -31,8 +31,8 @@ test("the leaderboard exposes category and selection-provenance filters", () => 
 });
 
 test("the study coverage links to the unavailable pinned sources", () => {
-  assert.match(html, /1\.12\.3 study includes 5,974 of 6,002 pinned repositories/);
-  assert.match(html, /2026-12-06-scanner-refresh-1-12-3-corpus\/manifest\.json[^>]*>1\.12\.3 run manifest/);
+  assert.match(html, /1\.12\.5 study includes 5,979 of 6,002 pinned repositories/);
+  assert.match(html, /2026-12-09-scanner-refresh-1-12-5-corpus\/manifest\.json[^>]*>1\.12\.5 run manifest/);
 });
 
 test("the leaderboard includes accessible pagination controls", () => {

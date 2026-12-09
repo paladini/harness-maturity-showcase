@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "platform": "WSL2 Ubuntu 24.04",
+  "commit": "f0aca06eb7482f083bed8406fadfcc0c05e45b1c",
+  "headMatchesPin": true,
+  "diffIndexClean": true,
+  "scannerRoot": "/corpus/ccxt",
+  "report": {
+    "toolVersion": "1.12.5",
+    "truncated": false,
+    "level": "Documented",
+    "score": "74/105"
+  },
+  "reportPath": "corpus/reports/ccxt.json",
+  "reportSha256": "a812c2e7bf92f9406ea9f7fa645dc9ed2c57ddaa1665f9c08b29bfdd0076a46b",
+  "checkoutDepth": 1,
+  "targetCodeExecuted": false
+}
