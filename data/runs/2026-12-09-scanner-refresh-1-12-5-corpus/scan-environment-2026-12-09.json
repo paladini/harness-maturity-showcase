@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "tool": "harness-score@1.12.5",
+  "host": "Windows with WSL2 Ubuntu 24.04",
+  "runtime": {
+    "node": "v18.19.1",
+    "npm": "9.2.0"
+  },
+  "runner": "corpus/run-parallel.mjs --resume --jobs 32",
+  "manifestEntries": 6002,
+  "completeReports": 5979,
+  "verifiedExactShaReceipts": 5979,
+  "unavailablePins": 23,
+  "checkout": {
+    "depth": 1,
+    "fetch": "git fetch --no-tags --depth 1 origin <manifest commit>",
+    "allBranchesFetched": false,
+    "targetRepositoryCodeExecuted": false
+  },
+  "cache": {
+    "reuse": "exact-SHA shallow checkout only",
+    "prune": "remove checkout after report and receipt are verified",
+    "resume": "re-run when report version or matching SHA/report-hash receipt is missing"
+  }
+}
