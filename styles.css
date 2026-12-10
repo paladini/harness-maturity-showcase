@@ -60,13 +60,19 @@ h1 em { color: var(--green); font-style: normal; }
 .signal > strong { display: block; margin-top: 56px; font: 800 clamp(70px, 8vw, 118px)/.8 var(--display); letter-spacing: -.08em; }
 .signal > p { color: var(--muted); font-size: 13px; }
 .signal-grid { margin-top: 48px; padding-top: 20px; display: grid; grid-template-columns: minmax(90px, .65fr) 1.35fr; gap: 20px; border-top: 1px solid var(--line); }
-.signal-grid div { display: flex; flex-direction: column; gap: 7px; }
+.signal-grid > div { display: flex; flex-direction: column; gap: 7px; }
 .signal-grid b { font: 700 20px var(--display); }
-.signal-grid span { font-size: 10px; color: var(--muted); }
+.signal-grid > div > span { font-size: 10px; color: var(--muted); }
 .version-counts { margin: 0; display: flex; flex-wrap: wrap; gap: 10px 18px; }
 .version-counts > div { display: grid; gap: 5px; }
 .version-counts dt { color: var(--muted); font-size: 10px; }
 .version-counts dd { margin: 0; font: 700 20px var(--display); }
+.version-history summary { width: fit-content; min-height: 24px; line-height: 24px; color: var(--green-dark); font-size: 12px; font-weight: 700; cursor: pointer; }
+.version-history summary span { text-decoration: underline; text-underline-offset: 3px; }
+.version-history summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.version-history:not([open]) .version-history-hide,
+.version-history[open] .version-history-show { display: none; }
+.version-history .version-counts { margin-top: 10px; }
 
 .podium-section { background: var(--night); color: #e9f1eb; padding: 100px clamp(24px, 7vw, 110px) 120px; }
 .podium-section .section-kicker { color: var(--lime); }
