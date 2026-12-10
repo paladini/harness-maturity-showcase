@@ -1,6 +1,7 @@
 import { filterProjects, formatRank, paginate, popularityLabel, rankedReports, reportVersions, repositoryCount } from "./ranking.mjs?v=20261206.1";
 
 const PAGE_SIZE = 100;
+const RECENT_VERSION_LIMIT = 5;
 
 const levels = {
   0: ["Unharnessed", "l0"],
@@ -26,14 +27,17 @@ document.querySelector("#total-count").textContent = repositoryCount(projects);
 document.querySelector("#scored-count").textContent = ranked.length;
 
 const versionCounts = document.querySelector("#version-counts");
-for (const version of versions) {
+const olderVersionCounts = document.querySelector("#older-version-counts");
+document.querySelector("#version-history").hidden = versions.length <= RECENT_VERSION_LIMIT;
+for (const [index, version] of versions.entries()) {
   const item = document.createElement("div");
   const label = document.createElement("dt");
   label.textContent = `harness-score ${version}`;
   const count = document.createElement("dd");
   count.textContent = rankings.get(version).length.toLocaleString("en-US");
   item.append(label, count);
-  versionCounts.append(item);
+  const list = index < RECENT_VERSION_LIMIT ? versionCounts : olderVersionCounts;
+  list.append(item);
 }
 
 const escapeHtml = (value) =>
